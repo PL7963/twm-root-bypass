@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">twmbypass</string>
+    <string name="xposed_description">Bypass root detection for Taiwan Mobile</string>
+</resources>
